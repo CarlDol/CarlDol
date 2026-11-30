@@ -7,7 +7,7 @@ I'm currently a Computer Science student at UIC with a concentration in software
 
 ## Technical Skills
 * **Languages:** C, C++, Python, Java, x86-64 Assembly
-* **Frameworks & Tools:** Spring Boot, React, Git, GitHub, Linux, GDB, Valgrind, Google Test, IntelliJ IDEA, LaTeX
+* **Frameworks & Tools:** Spring Boot, Git, GitHub, GDB, JavaFX, IntelliJ IDEA
 
 ## Featured Projects
 * **[Astronaut Health Monitor (NASA Space Apps Challenge)](https://github.com/CarlDol/NASA-Space-Apps)** — A full-stack astronaut health monitoring web app built with Java (Spring Boot) and TypeScript (React) that tracks 7 vital indicators against each crew member's personal 14-day baseline and provides offline-first decision support.
